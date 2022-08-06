@@ -1,3 +1,4 @@
 - [Ancestries](https://github.com/gitWize1/Legend-and-Myth/wiki/Ancestries)
 - [Attributes](https://github.com/gitWize1/Legend-and-Myth/wiki/Attributes)
 - [Jobs](https://github.com/gitWize1/Legend-and-Myth/wiki/Jobs)
+- [Magic and skills tree](https://github.com/gitWize1/Legend-and-Myth/wiki/Magic and skills tree)
