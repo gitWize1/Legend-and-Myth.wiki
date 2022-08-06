@@ -74,7 +74,7 @@ The types of weapon damage are hack, blunt, piercing, and explosive. Some weapon
 - Iron helmet
 - Iron boots
 
-#### Shields
+### Shields
 
 #### Light shield
 - Buckler
