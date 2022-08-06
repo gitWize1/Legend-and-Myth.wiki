@@ -2,3 +2,5 @@
 - [Attributes](https://github.com/gitWize1/Legend-and-Myth/wiki/Attributes)
 - [Jobs](https://github.com/gitWize1/Legend-and-Myth/wiki/Jobs)
 - [Magic and skills tree](https://github.com/gitWize1/Legend-and-Myth/wiki/Magic-and-skills-tree)
+- [Proficiencies](https://github.com/gitWize1/Legend-and-Myth/wiki/Proficiencies)
+- [Weapons and armor](https://github.com/gitWize1/Legend-and-Myth/wiki/Weapons-and-Armor)
