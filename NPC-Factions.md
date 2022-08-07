@@ -1,0 +1,11 @@
+## The Dragons
+Creatures that stood the test of time. They are known for hoarding gems, gold and silver.
+
+## The Ogres
+Though primal as they are, the ogres have established one of the largest and vastest empires.
+
+## THe Naga
+Mysterious and powerful. The naga mostly live in the waters, but they can go on land for long durations of time.
+
+## The Kobolds
+Red-skinned creatures that look similar to goblins, except they are known for their hairy manes and variety of masks. They are known for their culture of rituals nad shamanism.
