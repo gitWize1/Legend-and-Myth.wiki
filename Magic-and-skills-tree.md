@@ -1,6 +1,9 @@
 # Magic
 
-## Dark magic
+## Magical damage types
+Physical, mental, forbidden, holy, fire, earth, water, air
+
+## Forbidden magic
 - siphon: take 10hp from enemy target to yourself
 - raise minion: raise undead minion equal to your level
 
