@@ -1,4 +1,4 @@
-![half-giant](https://user-images.githubusercontent.com/95593899/183306797-5e837db2-830f-46d1-a563-504147c954f9.png)
+![half-giant](https://user-images.githubusercontent.com/95593899/183306839-65ec3f17-aa6a-4963-b36e-83747917d769.png)
 ## Half-giants
 Desc: The descendents of giants.
 - +5% melee damage & throwing damage
