@@ -1,4 +1,4 @@
-### Base Attributes
+## Base Attributes
 
 - Power: Melee damage
 - Endurance: Resistance to melee damage
@@ -11,7 +11,7 @@
 - Focus: Spell resistance
 - Wisdom: Mana points
 
-### Multipliers
+## Multipliers
 
 For every certain amount of points you put into a stat, a multiplier is applied to the attribute you have put points into. 
 Your character still improves when you put points into an attribute, but you only receive a bonus multiplier when you
