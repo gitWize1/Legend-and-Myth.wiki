@@ -2,9 +2,9 @@
 - I: Can wield a weapon in both hands
 
 ### Master of Weapons
-- I: +2 dmg /all weapon types
-- II: +4 dmg / all weapon types
-- III: +6 dmg / all weapon types
+- I: +2 dmg / all weapon types
+- II: +4 dmg / all weapon types + 1 extra weapon slot
+- III: +6 dmg / all weapon types + 1 extra weapon slot
 
 ### Battlemage
 - I: Can wield a weapon or shield with a staff
