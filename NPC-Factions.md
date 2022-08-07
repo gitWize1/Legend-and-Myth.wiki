@@ -8,4 +8,7 @@ Though primal as they are, the ogres have established one of the largest and vas
 Mysterious and powerful. The naga mostly live in the waters, but they can go on land for long durations of time.
 
 ## The Kobolds
-Red-skinned creatures that look similar to goblins, except they are known for their hairy manes and variety of masks. They are known for their culture of rituals nad shamanism.
+Red-skinned creatures that look similar to goblins, except they are known for their hairy manes and variety of masks. They are known for their culture of rituals and shamanism.
+
+## The Forsaken
+The forsaken are those who follow the way of Eneem, the god of corruption. They are considered to be possessed. The longer they worship Eneem, the stronger their bodies become. The most powerful of the forsaken cannot be slain by ordinary weapons.
