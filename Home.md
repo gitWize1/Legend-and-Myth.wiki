@@ -1,3 +1,4 @@
+- [The world](https://github.com/gitWize1/Legend-and-Myth/wiki/The-World)
 - [Ancestries](https://github.com/gitWize1/Legend-and-Myth/wiki/Ancestries)
 - [Attributes](https://github.com/gitWize1/Legend-and-Myth/wiki/Attributes)
 - [Jobs](https://github.com/gitWize1/Legend-and-Myth/wiki/Jobs)
@@ -6,4 +7,3 @@
 - [Weapons and armor](https://github.com/gitWize1/Legend-and-Myth/wiki/Weapons-and-Armor)
 - [NPC Factions](https://github.com/gitWize1/Legend-and-Myth/wiki/NPC-Factions)
 - [Beastiary](https://github.com/gitWize1/Legend-and-Myth/wiki/Beastiary)
-- [The world](https://github.com/gitWize1/Legend-and-Myth/wiki/The-World)
