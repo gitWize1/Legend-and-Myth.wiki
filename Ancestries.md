@@ -1,25 +1,25 @@
-### Half-giants
+## Half-giants
 Desc: The descendents of giants.
 - +5% melee damage & throwing damage
 
-### Humans
+## Humans
 Desc: The most common ancestry in the lands. They are versatile and resilient.
 - +10% progression in any skill tree
 
-### Elves
+## Elves
 Desc: There are three kinds of elves known to the lands. Royal elves, wild elves.
 - +5% ranged damage
 - +10% effect with nature skills and nature magic
 
-### Dwarves
+## Dwarves
 Desc: They like to drink, celebrate, and mine!
 - +5% damage resistance with armor
 - +5% hammer & axe damage
 
-### Beastkin
+## Beastkin
 Desc: Beings of an ancient curse. Their kind is found throughout all the land, taking many forms.
 - Immune to disease and poison
 
-### Halflings
+## Halflings
 Desc: Though the smallest in size, their craftiness and agility makes them some of the greatest rogues in all the land.
 - +10% with all rogue abilities
