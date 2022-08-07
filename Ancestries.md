@@ -3,6 +3,7 @@
 Desc: The descendents of giants.
 - +5% melee damage & throwing damage
 
+![human](https://user-images.githubusercontent.com/95593899/183307107-883692ad-1319-4e66-874b-df57e5d8c3a3.png)
 ## Humans
 Desc: The most common ancestry in the lands. They are versatile and resilient.
 - +10% progression in any skill tree
