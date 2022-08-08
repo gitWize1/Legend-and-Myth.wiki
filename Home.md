@@ -6,5 +6,5 @@
 ## [Magic and Skills tree](https://github.com/gitWize1/Legend-and-Myth/wiki/Magic-and-skills-tree)
 ## [NPC Factions](https://github.com/gitWize1/Legend-and-Myth/wiki/NPC-Factions)
 ## [Proficiencies](https://github.com/gitWize1/Legend-and-Myth/wiki/Proficiencies)
-## [Weapons, Shields, and Armor](https://github.com/gitWize1/Legend-and-Myth/wiki/Weapons-and-Armor)
 ## [The World](https://github.com/gitWize1/Legend-and-Myth/wiki/The-World)
+## [Weapons, Shields, and Armor](https://github.com/gitWize1/Legend-and-Myth/wiki/Weapons-and-Armor)
