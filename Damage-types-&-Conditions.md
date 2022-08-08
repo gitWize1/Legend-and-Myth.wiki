@@ -25,3 +25,7 @@ These are conditions usually inflicted from melee combat and sometimes magic.
 - Exhaustion (decreased energy for skills)
 - Wounded (decreased total health)
 - Drained (decreased mana)
+- Diseased (spreads to allies and is hard to cure)
+- Accursed (if not remedied by a priest, the character will turn to the forbidden)
+- Vampirism (caused by the bite of a vampire, and will convert the character over time)
+- Lycanthropy (like vampirism, only it turns the character into a werewolf)
