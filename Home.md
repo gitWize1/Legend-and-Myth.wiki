@@ -2,6 +2,7 @@
 ## [Attributes](https://github.com/gitWize1/Legend-and-Myth/wiki/Attributes)
 ## [Beastiary](https://github.com/gitWize1/Legend-and-Myth/wiki/Beastiary)
 ## [Character Creation](https://github.com/gitWize1/Legend-and-Myth/wiki/Character-Creation)
+## [Damage types & Conditions](https://github.com/gitWize1/Legend-and-Myth/wiki/Damage-types-&-Conditions)
 ## [Jobs](https://github.com/gitWize1/Legend-and-Myth/wiki/Jobs)
 ## [Magic & Skills tree](https://github.com/gitWize1/Legend-and-Myth/wiki/Magic-and-skills-tree)
 ## [NPC Factions](https://github.com/gitWize1/Legend-and-Myth/wiki/NPC-Factions)
