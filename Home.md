@@ -7,3 +7,4 @@
 ## [Weapons, Shields, and Armor](https://github.com/gitWize1/Legend-and-Myth/wiki/Weapons-and-Armor)
 ## [NPC Factions](https://github.com/gitWize1/Legend-and-Myth/wiki/NPC-Factions)
 ## [Beastiary](https://github.com/gitWize1/Legend-and-Myth/wiki/Beastiary)
+## [Character Creation](https://github.com/gitWize1/Legend-and-Myth/wiki/Character-Creation)
