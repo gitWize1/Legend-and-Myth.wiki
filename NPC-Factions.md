@@ -12,3 +12,6 @@ Red-skinned creatures that look similar to goblins, except they are known for th
 
 ## The Forsaken
 The forsaken are those who follow the way of Eneem, the god of corruption. They are considered to be possessed. The longer they worship Eneem, the stronger their bodies become. The most powerful of the forsaken cannot be slain by ordinary weapons.
+
+## The Giants
+Most of their kind are gone, destroyed by the ogre horde and dragons. They have taken up hold in isolated places away from danger. 
