@@ -5,7 +5,7 @@ Creatures that stood the test of time. They are known for hoarding gems, gold an
 Though primal as they are, the ogres have established one of the largest and vastest empires. The bulk of the ogre horde is in the plains and deserts of Ginivid.
 
 ## The Naga
-Mysterious and powerful serpents. The naga can communicate with mortals telepathically and use powerful mind magics. The naga mostly live in the waters, but they can go on land for long durations of time. They are known to hunt dragons for their hearts, but their mind magic does not work well on them. The naga are the most feared enemy in all the lands and seas.
+Mysterious and powerful serpents. They can communicate with mortals telepathically and use powerful mind magics. They mostly live in the waters, but they can go on land for long durations of time. They are known to hunt dragons for their hearts, but their mind magic does not work well on them. They are the most feared enemy in all the lands and seas.
 
 ## The Kobolds
 Red-skinned creatures that look similar to goblins, except they are known for their hairy manes and variety of masks. They are known for their culture of rituals and shamanism.
