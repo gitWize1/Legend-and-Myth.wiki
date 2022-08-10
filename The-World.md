@@ -11,4 +11,4 @@
 Ruins of an ancient race. A cataclysmic war that made a chasm between the two lands of Zenth and Alor.
 
 ## Ginivid
-
+![ginividCOA](https://user-images.githubusercontent.com/95593899/184005155-bf970ce3-0c20-41d3-a593-2f348fa45553.png)
