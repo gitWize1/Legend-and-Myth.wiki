@@ -6,7 +6,7 @@
 
 ## Holy magic
 - smite: +5 holy damage spell
-- protect I: melee and range damage reduction to ally target
+- protect: melee and range damage reduction to ally target
 
 ## Arcane magic
 - bolt: +5 arcane damage spell
