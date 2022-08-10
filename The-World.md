@@ -2,9 +2,7 @@
 ![worldMap](https://user-images.githubusercontent.com/95593899/183290288-eccde0a1-d34a-4495-b64f-0a8df829d27a.png)
 
 ## Elon
-![elonniaCOA](https://user-images.githubusercontent.com/95593899/183958525-beffd23c-47c4-410b-89e2-396ccb61e442.png)
-
-
+![elonniaCOA](https://user-images.githubusercontent.com/95593899/183958696-cfb0b7f7-5900-4d75-804d-643bbe26ab92.png)
 
 ## Zenth
 
