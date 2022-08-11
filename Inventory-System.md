@@ -1,1 +1,2 @@
+# Summary
 A player holds items in storage containers that they have on their character. For example, starting players have a small bag which can hold 10 items. If the player wants to increase their inventory space, they must purchase additional storage containers. The player can have a maximum of 4 storage containers. Mounts can also have storage containers and hold items in addition to the player's storage containers. Players that choose the merchant job can purchase a caravan which acts as a mount and a large storage unit as well.
